@@ -1,0 +1,313 @@
+{
+ "format": "haapa-program",
+ "version": 3,
+ "program_id": "d9849aa36d9f829e",
+ "name": "Full body, 3 days, A/B",
+ "created_at": "2026-12-07T12:00:00+02:00",
+ "weights": false,
+ "custom_exercises": [],
+ "routines": [
+  {
+   "ref": "r1",
+   "name": "Full body A",
+   "notes": "Weeks 1–2: learn the barbell lifts with a light or empty bar. Squat and bench in a rack with the safety bars set. Stop each set with about 2 reps still in you.",
+   "weekdays": [
+    1,
+    3,
+    5
+   ],
+   "plan_weeks": 12,
+   "alternates_with": "r2",
+   "deload": {
+    "every": 6,
+    "weight_pct": 80,
+    "sets": "half"
+   },
+   "exercises": [
+    {
+     "exercise": {
+      "code": 106,
+      "name_en": "Squat (Barbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 150,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 1,
+      "name_en": "Bench Press (Barbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 150,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 36,
+      "name_en": "Lat Pulldown (Cable)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 120,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 124,
+      "name_en": "Lying Leg Curl (Machine)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 2,
+     "reps": 10,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 90,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 10,
+      "reps_max": 15
+     }
+    },
+    {
+     "exercise": {
+      "code": 66,
+      "name_en": "Lateral Raise (Dumbbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 2,
+     "reps": 10,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 60,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 10,
+      "reps_max": 15
+     }
+    },
+    {
+     "exercise": {
+      "code": 141,
+      "name_en": "Plank"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 20,
+     "rest_s": 60,
+     "rule": {
+      "type": "time",
+      "time_step_s": 5,
+      "time_max_s": 60,
+      "on_miss": "repeat",
+      "miss_mode": "gentle"
+     }
+    }
+   ]
+  },
+  {
+   "ref": "r2",
+   "name": "Full body B",
+   "notes": "Weeks 1–2: learn the barbell lifts with a light or empty bar. Squat and bench in a rack with the safety bars set. Stop each set with about 2 reps still in you.",
+   "weekdays": [
+    1,
+    3,
+    5
+   ],
+   "plan_weeks": 12,
+   "alternates_with": "r1",
+   "deload": {
+    "every": 6,
+    "weight_pct": 80,
+    "sets": "half"
+   },
+   "exercises": [
+    {
+     "exercise": {
+      "code": 27,
+      "name_en": "Romanian Deadlift (Barbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 150,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 57,
+      "name_en": "Overhead Press (Barbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 120,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 41,
+      "name_en": "Bent-Over Row (Barbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 3,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 120,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 111,
+      "name_en": "Goblet Squat"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 2,
+     "reps": 10,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 90,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 10,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 6,
+      "name_en": "Bench Press (Dumbbell)"
+     },
+     "superset": null,
+     "mode": "progress",
+     "sets": 2,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 90,
+     "rule": {
+      "type": "ladder",
+      "step_kg": 2.5,
+      "hold": false,
+      "reps_step": 1,
+      "on_miss": "repeat",
+      "miss_mode": "gentle",
+      "reps_min": 8,
+      "reps_max": 12
+     }
+    },
+    {
+     "exercise": {
+      "code": 152,
+      "name_en": "Dead Bug"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": 8,
+     "weight_kg": null,
+     "duration_s": null,
+     "rest_s": 60,
+     "rule": null
+    }
+   ]
+  }
+ ]
+}
