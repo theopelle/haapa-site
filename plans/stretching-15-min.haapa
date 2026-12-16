@@ -1,0 +1,133 @@
+{
+ "format": "haapa-program",
+ "version": 1,
+ "program_id": "00825a56043d45b2",
+ "name": "Stretching, 15 minutes",
+ "created_at": "2026-12-07T12:00:00+02:00",
+ "weights": false,
+ "custom_exercises": [],
+ "routines": [
+  {
+   "ref": "r1",
+   "name": "Stretching",
+   "notes": "Stretch to a feeling of tightness, never pain. Do both sides on one-side stretches.",
+   "weekdays": [],
+   "plan_weeks": null,
+   "alternates_with": null,
+   "exercises": [
+    {
+     "exercise": {
+      "code": 188,
+      "name_en": "Child's Pose"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 177,
+      "name_en": "Doorway Chest Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 180,
+      "name_en": "Cross-Body Shoulder Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 202,
+      "name_en": "Kneeling Hip Flexor Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 205,
+      "name_en": "Figure-Four Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 214,
+      "name_en": "Lying Hamstring Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 220,
+      "name_en": "Standing Quad Stretch"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    },
+    {
+     "exercise": {
+      "code": 223,
+      "name_en": "Calf Stretch Against Wall"
+     },
+     "superset": null,
+     "mode": "track",
+     "sets": 2,
+     "reps": null,
+     "weight_kg": null,
+     "duration_s": 30,
+     "rest_s": 15,
+     "rule": null
+    }
+   ]
+  }
+ ]
+}
